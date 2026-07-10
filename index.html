@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Creative Form</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background-image:url("background.jpg");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    background-attachment:fixed;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.container{
+    width:380px;
+    background:rgba(255,255,255,.88);
+    backdrop-filter:blur(6px);
+    border-radius:20px;
+    padding:25px;
+    box-shadow:0 0 25px rgba(0,0,0,.4);
+    text-align:center;
+}
+
+img{
+    width:170px;
+    height:170px;
+    object-fit:cover;
+    border-radius:50%;
+    border:5px solid #ff69b4;
+    margin-bottom:20px;
+}
+
+h2{
+    color:#d63384;
+    margin-bottom:15px;
+}
+
+label{
+    display:block;
+    text-align:left;
+    margin-top:12px;
+    color:#444;
+    font-weight:bold;
+}
+
+input{
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+    border:2px solid #ffc0cb;
+    border-radius:10px;
+}
+
+input:focus{
+    border-color:#d63384;
+    outline:none;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    margin-top:20px;
+    background:#d63384;
+    color:white;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#b5176f;
+}
+
+audio{
+    width:100%;
+    margin-top:20px;
+}
+
+.footer{
+    margin-top:15px;
+    color:#666;
+    font-size:14px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<img src="Screenshot 2026-07-11 003028.png" alt="Image">
+
+<h2>Client Information</h2>
+
+<form>
+
+<label>Name</label>
+<input type="text" placeholder="Enter your name" required>
+
+<label>Phone Number</label>
+<input type="tel" placeholder="Enter your phone" required>
+
+<label>Email</label>
+<input type="email" placeholder="Enter your email" required>
+
+<label>Password</label>
+<input type="password" placeholder="Enter your password" required>
+
+<label>Age</label>
+<input type="number" placeholder="Enter your age" required>
+
+<button type="submit">Send Data</button>
+
+</form>
+
+<h2 style="margin-top:25px;">Audio Player</h2>
+
+<audio controls>
+    <source src="boons_freak-rain-sound-188158 (3) (3).mp3" type="audio/mpeg">
+</audio>
+
+<div class="footer">
+    Designed by Hala
+</div>
+
+</div>
+
+</body>
+</html>
